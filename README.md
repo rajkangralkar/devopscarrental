@@ -28,9 +28,9 @@ The primary focus of this project is implementing a **CI/CD pipeline using Jenki
 - **Compute:** Amazon EC2
 - **CI/CD Tool:** Jenkins
 - **Version Control:** Git, GitHub
-- **Build Tool:** Maven / npm
-- **Web Server:** Apache / Nginx
-- **Monitoring:** CloudWatch
+- **Build Tool:**  npm
+- **Web Server:**  Nginx
+
 
 ---
 
@@ -101,7 +101,7 @@ devops-car-rental/
 ├── scripts/
 ├── Jenkinsfile
 ├── README.md
-└── pom.xml / package.json
+
 ```
 
 
