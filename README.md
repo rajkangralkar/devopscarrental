@@ -122,6 +122,4 @@ devops-car-rental/
 
 ---
 
-## 📄 License
 
-MIT License
