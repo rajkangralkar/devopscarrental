@@ -85,14 +85,7 @@ docker run -p 8080:8080 car-rental-app
 
 ---
 
-## ☸️ Kubernetes Deployment
 
-```bash
-kubectl apply -f k8s/
-kubectl get all
-```
-
----
 
 ## 📂 Project Structure
 
