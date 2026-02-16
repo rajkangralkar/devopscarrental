@@ -44,23 +44,21 @@ Beyond functionality, the core objective of this project is to implement a **rob
 
 ## 🏗️ System Architecture
 
-+--------+
-|  User  |
-+--------+
-     |
-     v
-+-----------+
-|  Browser  |
-+-----------+
-     |
-     v
-+---------------------------+
-|     AWS EC2 Instance      |
-|---------------------------|
-|  - Jenkins (CI/CD)        |
-|  - Application Server     |
-|  - MySQL Database         |
-+---------------------------+
+User
+
+  ↓
+  
+Browser
+
+  ↓
+  
+EC2 Instance
+
+  ├── Jenkins
+  
+  ├── Application Server
+  
+  └── Database
 
 
 
